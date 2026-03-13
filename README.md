@@ -1,6 +1,6 @@
 # magcli
 
-A command-line tool for interacting with [Magnolia CMS](https://www.magnolia-cms.com/) instances.
+A fast, developer-friendly command-line tool for managing [Magnolia CMS](https://www.magnolia-cms.com/) instances directly from your terminal, built with Go for cross-platform support and single-binary distribution. Whether you need to list and publish pages, inspect installed modules, or manage authentication across multiple Magnolia environments, `magcli` provides a clean and scriptable interface that fits naturally into your existing development workflow. Designed with a modular architecture that cleanly separates CLI concerns from HTTP client logic, the project is easy to extend with new Magnolia API operations and straightforward to test thanks to dependency injection and zero global state.
 
 ## Installation
 
